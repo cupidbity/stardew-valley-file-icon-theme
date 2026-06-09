@@ -162,6 +162,18 @@
         "_c_file": {
             "iconPath": "./Quartz.png"
         },
+        "_idl_file": {
+            "iconPath": "./Wheel.png"
+        },
+        "_h_file": {
+            "iconPath": "./Tulip.png"
+        },
+        "_js_file": {
+            "iconPath": "./Cat.png"
+        },
+        "_gitattributes_file": {
+            "iconPath": "./Coffee_Bean.png"
+        },
         "_go_file": {
             "iconPath": "./Bok_Choy.png"
         },
@@ -272,6 +284,120 @@
         },
         "_server_file": {
             "iconPath": "./Salmonberry.png"
+        },
+        "_cpp_pearl_file": {
+            "iconPath": "./winter/Pearl.png"
+        },
+        "_lua_file": {
+            "iconPath": "./Galaxy_Soul.png"
+        },
+        "_dart_file": {
+            "iconPath": "./Star_Shards.png"
+        },
+        "_clojure_file": {
+            "iconPath": "./Prismatic_Slime.gif"
+        },
+        "_elixir_file": {
+            "iconPath": "./winter/Crystal_Fruit.png"
+        },
+        "_elm_file": {
+            "iconPath": "./winter/Maple_stump_Winter.png"
+        },
+        "_r_file": {
+            "iconPath": "./autumn/Beet.png"
+        },
+        "_julia_file": {
+            "iconPath": "./autumn/Fairy_Rose.png"
+        },
+        "_perl_file": {
+            "iconPath": "./winter/Nautilus_Shell.png"
+        },
+        "_groovy_file": {
+            "iconPath": "./autumn/Sweet_Gem_Berry.png"
+        },
+        "_fsharp_file": {
+            "iconPath": "./Blobfish.png"
+        },
+        "_vb_file": {
+            "iconPath": "./Bundle_Yellow.png"
+        },
+        "_solidity_file": {
+            "iconPath": "./SunAnimated.gif"
+        },
+        "_zig_file": {
+            "iconPath": "./StormAnimated.gif"
+        },
+        "_nim_file": {
+            "iconPath": "./Mystic_Stone.png"
+        },
+        "_haskell_file": {
+            "iconPath": "./autumn/Hazelnut.png"
+        },
+        "_ocaml_file": {
+            "iconPath": "./Cat_1.png"
+        },
+        "_astro_file": {
+            "iconPath": "./Stone_Owl_Random.png"
+        },
+        "_ejs_file": {
+            "iconPath": "./Brown_Chicken.png"
+        },
+        "_pug_file": {
+            "iconPath": "./Dog_1.png"
+        },
+        "_haml_file": {
+            "iconPath": "./Dog_2.png"
+        },
+        "_csv_file": {
+            "iconPath": "./Catalogue.png"
+        },
+        "_graphql_ext_file": {
+            "iconPath": "./winter/Holly.png"
+        },
+        "_proto_ext_file": {
+            "iconPath": "./Dwarf_Scroll_II.png"
+        },
+        "_avro_file": {
+            "iconPath": "./Crow.png"
+        },
+        "_parquet_file": {
+            "iconPath": "./autumn/Wheat.png"
+        },
+        "_awk_file": {
+            "iconPath": "./White_Chicken.png"
+        },
+        "_gradle_file": {
+            "iconPath": "./Stone_Chest.png"
+        },
+        "_make_file": {
+            "iconPath": "./Farm_Computer.png"
+        },
+        "_bazel_ext_file": {
+            "iconPath": "./Tea_Bush.png"
+        },
+        "_vsix_file": {
+            "iconPath": "./Mini-Shipping_Bin.png"
+        },
+        "_wheel_pkg_file": {
+            "iconPath": "./Bundle_Orange.png"
+        },
+        "_gem_file": {
+            "iconPath": "./winter/Iridium_Quality.png"
+        },
+        "_rtf_file": {
+            "iconPath": "./Book.png"
+        },
+        "_tex_file": {
+            "iconPath": "./Scroll.png"
+        },
+        "_asciidoc_file": {
+            "iconPath": "./Dwarf_Scroll_III.png"
+        },
+        "_rst_file": {
+            "iconPath": "./Dwarf_Scroll_IV.png"
+        },
+        "_org_file": {
+            "iconPath": "./Dwarvish_Translation_Guide.png"
         }
     },
     "rootFolder": "_root_folder",
@@ -313,6 +439,7 @@
         "AUTHORS.txt": "_AUTHORS_file",
         "authors.md": "_AUTHORS_file",
         ".gitignore": "_ignore_git_file",
+        ".gitattributes": "_gitattributes_file",
         ".eslintignore": "_ignore_eslint_file",
         ".prettierignore": "_ignore_file",
         ".dockerignore": "_ignore_file",
@@ -368,7 +495,7 @@
         "stylus": "_stylus_file",
         "jsx": "_jsx_file",
         "tsx": "_tsx_file",
-        "js": "_javascript_file",
+        "js": "_js_file",
         "mjs": "_javascript_file",
         "cjs": "_javascript_file",
         "ts": "_typescript_file",
@@ -429,12 +556,13 @@
         "class": "_java_file",
         "jar": "_java_file",
         "cs": "_csharp_file",
-        "cpp": "_cpp_file",
+        "cpp": "_cpp_pearl_file",
         "cxx": "_cpp_file",
         "cc": "_cpp_file",
         "c": "_c_file",
-        "h": "_c_file",
+        "h": "_h_file",
         "hpp": "_cpp_file",
+        "idl": "_idl_file",
         "go": "_go_file",
         "rs": "_rust_file",
         "swift": "_swift_file",
@@ -484,6 +612,49 @@
         "p12": "_certificate_file",
         "pfx": "_certificate_file",
         "log": "_log_file",
-        "http": "_php_file"
+        "http": "_php_file",
+        "lua": "_lua_file",
+        "dart": "_dart_file",
+        "clj": "_clojure_file",
+        "ex": "_elixir_file",
+        "exs": "_elixir_file",
+        "elm": "_elm_file",
+        "r": "_r_file",
+        "jl": "_julia_file",
+        "pl": "_perl_file",
+        "groovy": "_groovy_file",
+        "fs": "_fsharp_file",
+        "vb": "_vb_file",
+        "sol": "_solidity_file",
+        "zig": "_zig_file",
+        "nim": "_nim_file",
+        "hs": "_haskell_file",
+        "ml": "_ocaml_file",
+        "astro": "_astro_file",
+        "ejs": "_ejs_file",
+        "pug": "_pug_file",
+        "haml": "_haml_file",
+        "csv": "_csv_file",
+        "tsv": "_csv_file",
+        "graphql": "_graphql_ext_file",
+        "gql": "_graphql_ext_file",
+        "proto": "_proto_ext_file",
+        "avro": "_avro_file",
+        "parquet": "_parquet_file",
+        "awk": "_awk_file",
+        "gradle": "_gradle_file",
+        "cmake": "_make_file",
+        "mk": "_make_file",
+        "bazel": "_bazel_ext_file",
+        "vsix": "_vsix_file",
+        "whl": "_wheel_pkg_file",
+        "gem": "_gem_file",
+        "rtf": "_rtf_file",
+        "tex": "_tex_file",
+        "adoc": "_asciidoc_file",
+        "rst": "_rst_file",
+        "org": "_org_file",
+        "markdown": "_markdown_file",
+        "bmp": "_png_file"
     }
 }
